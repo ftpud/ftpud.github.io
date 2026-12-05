@@ -1,0 +1,32 @@
+:root { --ink: #eaf2f6; --muted: #a8bac8; --mint: #6febd2; --bg: #0a111c; --card: #121d2b; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
+a { color: var(--mint); }
+header.hero { background: radial-gradient(circle at 80% 0%, #17594f 0, transparent 55%), radial-gradient(circle at 0% 100%, #2c2160 0, transparent 60%), #0b1b24; padding: 56px 24px 48px; text-align: center; }
+header.hero img.icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+header.hero h1 { font-size: 46px; margin: 18px 0 4px; letter-spacing: -.5px; }
+.tagline { font-size: 24px; color: var(--mint); margin: 0 0 18px; }
+.lead { max-width: 660px; margin: 0 auto; color: #cddbe6; font-size: 18px; }
+.languages { margin-top: 28px; font-size: 14px; }
+.languages a { display: inline-block; margin: 4px 8px; color: var(--muted); text-decoration: none; }
+main { max-width: 1040px; margin: 0 auto; padding: 36px 24px 0; }
+.shots { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 18px; scroll-snap-type: x mandatory; }
+.shots img { width: 240px; flex: 0 0 auto; align-self: flex-start; border-radius: 18px; scroll-snap-align: start; }
+.videos { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 28px 0; }
+.videos video { width: 260px; border-radius: 22px; background: #000; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 28px 0; }
+.card { background: var(--card); border-radius: 18px; padding: 22px 24px; }
+.card h3 { margin: 0 0 8px; font-size: 17px; }
+.card p, .card ul { margin: 0; color: var(--muted); }
+.card ul { padding-left: 20px; }
+.note { color: var(--muted); font-size: 14px; }
+section h2 { font-size: 28px; margin: 40px 0 8px; }
+.doc { max-width: 780px; margin: 0 auto; padding: 36px 24px; }
+.doc h1 { font-size: 34px; margin-bottom: 4px; }
+.doc h2 { font-size: 22px; margin-top: 32px; }
+.doc .meta { color: var(--muted); margin-top: 0; }
+nav.top { background: #0b1b24; padding: 14px 24px; }
+nav.top a { color: #fff; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 10px; }
+nav.top img { width: 30px; height: 30px; border-radius: 7px; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 32px 24px 48px; }
+footer a { margin: 0 10px; }
